@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Rust/Cargo
+target/
+Cargo.lock
+**/*.rs.bk
+*.pyd
+*.so
+*.dylib

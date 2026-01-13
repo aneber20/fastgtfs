@@ -1,0 +1,16 @@
+cargo-features = ["edition2024"]
+
+[package]
+name = "fastgtfs"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "fastgtfs"
+crate-type = ["cdylib"]
+
+[dependencies]
+polars = "0.52"
+pyo3 = { version = "0.22", features = ["extension-module"] }
+zip = "2.2"
+
